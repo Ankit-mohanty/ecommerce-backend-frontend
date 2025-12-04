@@ -1,5 +1,3 @@
-Here’s a proposed **README.md** for your project (feel free to adjust wording, add badges, or modify sections to match your preferences).  
-You can place this in the root of your repository for clarity.
 
 * * *
 
